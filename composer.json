@@ -1,0 +1,30 @@
+{
+    "name": "jamel/crud-gen",
+    "description": "A powerful Laravel package that automatically generates CRUD view templates for your Eloquent models based on database migrations.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Jamel\\CrudGen\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Zamoula",
+            "email": "jamelmrad000@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "php": "^7.4|^8.0|^8.1|^8.2|^8.3",
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Jamel\\CrudGen\\CrudServiceProvider"
+            ]
+        }
+    },
+    "prefer-stable": true
+}
